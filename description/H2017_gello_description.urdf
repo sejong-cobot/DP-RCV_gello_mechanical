@@ -1,0 +1,278 @@
+<?xml version="1.0"?>
+<robot name="gello_v2">
+  <material name="print_light">
+    <color rgba="0.91 0.93 0.94 1" />
+  </material>
+  <material name="print_grey">
+    <color rgba="0.42 0.45 0.50 1" />
+  </material>
+  <material name="motor">
+    <color rgba="0.12 0.14 0.16 1" />
+  </material>
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0 -0.00050951 0.0072086" rpy="0 0 0" />
+      <mass value="0.4328" />
+      <inertia ixx="0.0004876" ixy="0" ixz="0" iyy="0.0004826" iyz="4.698e-06" izz="0.0005851" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../mesh/base.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="print_grey" />
+    </visual>
+    <visual name="motor_J1">
+      <origin xyz="0 -0.012 0.0188" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0285 0.0465 0.034" />
+      </geometry>
+      <material name="motor" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../mesh/base.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="motor_J1">
+      <origin xyz="0 -0.012 0.0188" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0285 0.0465 0.034" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link_1">
+    <inertial>
+      <origin xyz="0 -0.0027132 -0.012055" rpy="0 0 0" />
+      <mass value="0.1906" />
+      <inertia ixx="8.919e-05" ixy="0" ixz="0" iyy="9.846e-05" iyz="-1.832e-06" izz="5.919e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../mesh/link1_shoulder.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="print_light" />
+    </visual>
+    <visual name="motor_J2">
+      <origin xyz="0 0 -0.0119995" rpy="1.571 0 3.14139" />
+      <geometry>
+        <box size="0.0285 0.0465 0.034" />
+      </geometry>
+      <material name="motor" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../mesh/link1_shoulder.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="motor_J2">
+      <origin xyz="0 0 -0.0119995" rpy="1.571 0 3.14139" />
+      <geometry>
+        <box size="0.0285 0.0465 0.034" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link_2">
+    <inertial>
+      <origin xyz="0.11602 0 0.036342" rpy="0 0 0" />
+      <mass value="0.3421" />
+      <inertia ixx="0.0001396" ixy="-1.174e-08" ixz="-1.274e-05" iyy="0.002317" iyz="0" izz="0.002343" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../mesh/link2_upper_arm.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="print_grey" />
+    </visual>
+    <visual name="motor_J3">
+      <origin xyz="0.1908 0 0.0337827" rpy="3.14159 0 1.5708" />
+      <geometry>
+        <box size="0.0285 0.0465 0.034" />
+      </geometry>
+      <material name="motor" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../mesh/link2_upper_arm.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="motor_J3">
+      <origin xyz="0.1908 0 0.0337827" rpy="3.14159 0 1.5708" />
+      <geometry>
+        <box size="0.0285 0.0465 0.034" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link_3">
+    <inertial>
+      <origin xyz="-0.00020928 0.0059313 0.00076737" rpy="0 0 0" />
+      <mass value="0.0812" />
+      <inertia ixx="1.616e-05" ixy="-1.684e-07" ixz="-1.575e-08" iyy="2.593e-05" iyz="-3.24e-08" izz="3.208e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../mesh/link3_elbow.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="print_light" />
+    </visual>
+    <visual name="motor_J4">
+      <origin xyz="-0.0075 -0.002 3.39439e-05" rpy="2.35609 1.57051 0.785296" />
+      <geometry>
+        <box size="0.02 0.034 0.023" />
+      </geometry>
+      <material name="motor" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../mesh/link3_elbow.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="motor_J4">
+      <origin xyz="-0.0075 -0.002 3.39439e-05" rpy="2.35609 1.57051 0.785296" />
+      <geometry>
+        <box size="0.02 0.034 0.023" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link_4">
+    <inertial>
+      <origin xyz="1.9141e-05 -0.023553 -0.067999" rpy="0 0 0" />
+      <mass value="0.1636" />
+      <inertia ixx="0.0004928" ixy="-1.468e-08" ixz="8.13e-08" iyy="0.0004732" iyz="8.005e-05" izz="5.185e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../mesh/link4_forearm.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="print_grey" />
+    </visual>
+    <visual name="motor_J5">
+      <origin xyz="0 -0.0290015 -0.00749409" rpy="1.571 0.000203673 -3.14159" />
+      <geometry>
+        <box size="0.02 0.034 0.023" />
+      </geometry>
+      <material name="motor" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../mesh/link4_forearm.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="motor_J5">
+      <origin xyz="0 -0.0290015 -0.00749409" rpy="1.571 0.000203673 -3.14159" />
+      <geometry>
+        <box size="0.02 0.034 0.023" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link_5">
+    <inertial>
+      <origin xyz="-0.00020911 0.0059252 -0.0007178" rpy="0 0 0" />
+      <mass value="0.0811" />
+      <inertia ixx="1.614e-05" ixy="-1.683e-07" ixz="9.109e-09" iyy="2.589e-05" iyz="2.378e-08" izz="3.204e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../mesh/link5_wrist.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="print_light" />
+    </visual>
+    <visual name="motor_J6">
+      <origin xyz="-0.0075 -0.002 3.97946e-06" rpy="2.35609 1.57051 0.785296" />
+      <geometry>
+        <box size="0.02 0.034 0.023" />
+      </geometry>
+      <material name="motor" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../mesh/link5_wrist.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="motor_J6">
+      <origin xyz="-0.0075 -0.002 3.97946e-06" rpy="2.35609 1.57051 0.785296" />
+      <geometry>
+        <box size="0.02 0.034 0.023" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link_6">
+    <inertial>
+      <origin xyz="-1.1205e-05 -5.9307e-06 0.025926" rpy="0 0 0" />
+      <mass value="0.0278" />
+      <inertia ixx="1.786e-05" ixy="0" ixz="2.796e-09" iyy="1.786e-05" iyz="0" izz="4.088e-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../mesh/link6_handle.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="print_grey" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../mesh/link6_handle.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="grip_center" />
+  <joint name="joint_1" type="revolute">
+    <parent link="base_link" />
+    <child link="link_1" />
+    <origin xyz="0 0 0.082632" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-6.2832" upper="6.2832" effort="4.1" velocity="4.817" />
+  </joint>
+  <joint name="joint_2" type="revolute">
+    <parent link="link_1" />
+    <child link="link_2" />
+    <origin xyz="0 0.002376 0" rpy="0 -1.571 -1.571" />
+    <axis xyz="0 0 1" />
+    <limit lower="-2.1817" upper="2.1817" effort="4.1" velocity="4.817" />
+  </joint>
+  <joint name="joint_3" type="revolute">
+    <parent link="link_2" />
+    <child link="link_3" />
+    <origin xyz="0.2028 0 0" rpy="0 0 1.571" />
+    <axis xyz="0 0 1" />
+    <limit lower="-2.7925" upper="2.7925" effort="4.1" velocity="4.817" />
+  </joint>
+  <joint name="joint_4" type="revolute">
+    <parent link="link_3" />
+    <child link="link_4" />
+    <origin xyz="0 -0.17616 0" rpy="1.571 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-6.2832" upper="6.2832" effort="1.0" velocity="7.435" />
+  </joint>
+  <joint name="joint_5" type="revolute">
+    <parent link="link_4" />
+    <child link="link_5" />
+    <origin xyz="0 0 0" rpy="-1.571 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-6.2832" upper="6.2832" effort="1.0" velocity="7.435" />
+  </joint>
+  <joint name="joint_6" type="revolute">
+    <parent link="link_5" />
+    <child link="link_6" />
+    <origin xyz="0 -0.02904 0" rpy="1.571 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-6.2832" upper="6.2832" effort="1.0" velocity="7.435" />
+  </joint>
+  <joint name="link_6_to_grip_center" type="fixed">
+    <parent link="link_6" />
+    <child link="grip_center" />
+    <origin xyz="0 0 0.02996" rpy="0 0 0" />
+  </joint>
+</robot>
